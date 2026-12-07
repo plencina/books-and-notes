@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js"></script>
+    <link href="styles.css" rel="stylesheet">
+    <title>Libros</title>
+</head>
+
+<body>
+    <p id="notes">LIBROS - ANOTACIONES</p>
+    <div id="banner"></div>
+    <div class="addContainer">
+        <input id="createBookInput" />
+        <button id="createBookButton">+ libro</button>
+    </div>
+    <div id="root"></div>
+    <div id="bookViewer">
+        <div class="bookContent">
+            <p id="bookId" style="color:#F2E394"></p>
+            <p id="pageLeftNumber">9</p>
+            <textarea id="pageLeftText" spellcheck="false"></textarea>
+        </div>
+        <div class="bookContent">
+            <p id="pageRightNumber">9</p>
+            <textarea id="pageRightText" spellcheck="false"></textarea>
+        </div>
+        <div class="bookNavigation">
+            <input id="pageNumber">
+            <button id="beforePage">anterior</button>
+            <button id="nextPage">siguiente</button>
+            <button id="savePages">guardar</button>
+            <button id="closeBook">cerrar</button>
+            <button id="delete">eliminar</button>
+        </div>
+    </div>
+</body>
+
+</html>
